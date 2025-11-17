@@ -1,0 +1,41 @@
+:root {
+    --main-color: #FF7066; /* Coral Pink */
+    --sub-color-bg: #F9F4EF; /* Warm Beige */
+    --text-color: #343a40; /* Dark Gray */
+}
+
+body {
+    background-color: var(--sub-color-bg);
+    color: var(--text-color);
+}
+
+.navbar-brand {
+    color: var(--main-color);
+    font-weight: bold;
+}
+
+.navbar-brand:hover {
+    color: #e06258;
+}
+
+.filter-btn.btn-outline-primary {
+    --bs-btn-color: var(--main-color);
+    --bs-btn-border-color: var(--main-color);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--main-color);
+    --bs-btn-hover-border-color: var(--main-color);
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: var(--main-color);
+    --bs-btn-active-border-color: var(--main-color);
+    --bs-btn-focus-shadow-rgb: 255, 112, 102;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card-title {
+    color: var(--main-color);
+}

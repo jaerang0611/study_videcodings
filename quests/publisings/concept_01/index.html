@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>우리의 순간들 (Our Moments)</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand" href="#">우리의 순간들</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">홈</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#who">누구와</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#what">무엇을</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#log">우리의 기록</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#mypick">마이 페이지</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container my-5">
+        <!-- Filter Section -->
+        <section id="who" class="text-center mb-5">
+            <h2 class="mb-4">'누구를 위한 어떤 경험이 필요한가?'</h2>
+            <div id="filter-buttons" class="btn-group" role="group" aria-label="Filter buttons">
+                <button type="button" class="btn btn-outline-primary filter-btn" data-filter="all">전체</button>
+                <button type="button" class="btn btn-outline-primary filter-btn" data-filter="friend">친구</button>
+                <button type="button" class="btn btn-outline-primary filter-btn" data-filter="couple">연인</button>
+                <button type="button" class="btn btn-outline-primary filter-btn" data-filter="family">가족</button>
+            </div>
+        </section>
+
+        <!-- Activity Cards Section -->
+        <section id="activity-cards">
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                <!-- Activity cards will be dynamically inserted here -->
+            </div>
+        </section>
+    </main>
+
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/data/activities.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
